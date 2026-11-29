@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One tool, two ways in | AI.Care 2026 | Dr Eric R Miller</title>
+<meta name="description" content="Slides, references and contact for Dr Eric R Miller's AI.Care 2026 talk on implementing ambient AI clinical documentation in rural general practice and urgent care.">
+<link rel="canonical" href="https://drericrmiller.com/aicare/">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap">
+<style>
+  :root {
+    --ink: #16191c;
+    --muted: #5f6569;
+    --rule: #d8d3c8;
+    --paper: #fdfdfb;
+    --mark: #1B2A4A;
+    --accent: #2A7F8E;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.0625rem;
+    line-height: 1.62;
+    font-optical-sizing: auto;
+  }
+  .page { max-width: 39rem; margin: 0 auto; padding: 4.5rem 1.5rem 6rem; }
+  @media (min-width: 40rem) { .page { padding: 7rem 2rem 8rem; } }
+  .masthead { margin-bottom: 3.25rem; }
+  .emblem { display: block; width: 6rem; height: auto; margin: 0 0 1.75rem; }
+  .eyebrow { margin: 0 0 0.6rem; font-size: 0.9375rem; letter-spacing: 0.055em; color: var(--muted); }
+  .masthead h1 {
+    font-size: clamp(2.3rem, 8vw, 3.6rem);
+    font-weight: 300;
+    line-height: 1.04;
+    letter-spacing: -0.021em;
+    margin: 0;
+  }
+  .standfirst { margin: 1.6rem 0 0; font-size: 1.1875rem; font-style: italic; font-weight: 300; line-height: 1.5; max-width: 32rem; }
+  section { margin-top: 3.25rem; }
+  h2 { font-size: 1rem; font-weight: 500; margin: 0 0 1.1rem; padding-bottom: 0.55rem; border-bottom: 1px solid var(--rule); color: var(--mark); }
+  p { margin: 0 0 1.1rem; }
+  p:last-child { margin-bottom: 0; }
+  .roles, .works, .points { list-style: none; margin: 0; padding: 0; }
+  .roles li { margin-bottom: 1.2rem; }
+  .roles li:last-child { margin-bottom: 0; }
+  .role-title { display: block; }
+  .role-org { display: block; color: var(--muted); font-size: 0.9375rem; }
+  .points li { margin-bottom: 0.9rem; padding-left: 1.4rem; text-indent: -1.4rem; }
+  .points li::before { content: "\25AA"; display: inline-block; width: 1.4rem; text-indent: 0; color: var(--accent); }
+  .works li { margin-bottom: 1.25rem; padding-left: 1.4rem; text-indent: -1.4rem; font-size: 0.9375rem; line-height: 1.55; }
+  .works li:last-child { margin-bottom: 0; }
+  .works .venue { color: var(--muted); }
+  h3 { font-size: 0.9375rem; font-weight: 500; color: var(--muted); margin: 1.9rem 0 0.9rem; }
+  h3:first-of-type { margin-top: 0; }
+  a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--mark); outline-offset: 3px; }
+  .note { font-size: 0.9375rem; color: var(--muted); }
+  footer { margin-top: 4.5rem; padding-top: 1.1rem; border-top: 1px solid var(--rule); font-size: 0.8125rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="masthead">
+    <a href="/" aria-label="Dr Eric R Miller, home"><img class="emblem" src="/erm-emblem.svg" alt=""></a>
+    <p class="eyebrow">AI.CARE 2026 &middot; CROWN MELBOURNE</p>
+    <h1>One tool, two ways in</h1>
+    <p class="standfirst">Implementing ambient AI clinical documentation in regional and rural Australian general practice and urgent care.</p>
+  </header>
+
+  <section>
+    <h2>The talk</h2>
+    <ul class="roles">
+      <li><span class="role-title">Monday 23 November 2026, 12:00</span><span class="role-org">Session 111, The Science of Implementation, AI.Care 2026, Crown Melbourne</span></li>
+      <li><span class="role-title">Dr Eric R Miller</span><span class="role-org">Clinical Lead, Buderim Medicare Urgent Care Clinic; Associate Professor (Academic Title), School of Health, University of the Sunshine Coast</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>In brief</h2>
+    <p>The same kind of ambient AI scribe reached two very different Queensland settings by opposite routes. In rural general practice it spread one clinician at a time, on personal accounts, with no contract. In Medicare urgent care it arrived later, under an organisational contract, with nurses included and consent built into the workflow.</p>
+    <p>Both routes worked, for different reasons. Clinicians move fast. Organisations make it safe. You need both.</p>
+    <ul class="points">
+      <li>Four things decided whether it worked, and none of them was the software: clinicians who think aloud, a template set up once, a steady network path from the consult room, and layered consent.</li>
+      <li>One AI draft and one clinician review now produce three documents that leave the building. For a patient with no regular GP, the discharge summary is the whole handover.</li>
+      <li>Omission is the commonest scribe error. Before you sign, look for what is missing, not just what is wrong.</li>
+      <li>Personal accounts make uptake invisible to the organisation and to researchers. Start a register of who uses which scribe, at every site.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Slides</h2>
+    <p>Slides as presented, without speaker notes. <a href="https://doi.org/10.5281/zenodo.24639819">Download the PDF</a> (Zenodo, doi:10.5281/zenodo.24639819). Licensed CC BY 4.0; third-party images and figures keep their own licences, as credited on each slide.</p>
+      <p class="note">Cite as: Miller ER. One tool, two ways in: implementing ambient AI clinical documentation in regional and rural Australian general practice and urgent care. AI.Care 2026, Australasian Institute of Digital Health; 23 November 2026; Melbourne. doi:10.5281/zenodo.24639819</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+
+    <h3>Implementation frameworks</h3>
+    <ul class="works">
+      <li>Greenhalgh T, Robert G, Macfarlane F, Bate P, Kyriakidou O. Diffusion of innovations in service organizations: systematic review and recommendations. <span class="venue">Milbank Q 2004;82(4):581-629.</span> <a href="https://doi.org/10.1111/j.0887-378X.2004.00325.x">doi:10.1111/j.0887-378X.2004.00325.x</a></li>
+      <li>Greenhalgh T, Wherton J, Papoutsi C, et al. Beyond adoption: a new framework for theorizing and evaluating nonadoption, abandonment, and challenges to the scale-up, spread, and sustainability of health and care technologies (NASSS). <span class="venue">J Med Internet Res 2017;19(11):e367.</span> <a href="https://doi.org/10.2196/jmir.8775">doi:10.2196/jmir.8775</a></li>
+      <li>Proctor E, Silmere H, Raghavan R, et al. Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda. <span class="venue">Adm Policy Ment Health 2011;38:65-76.</span> <a href="https://doi.org/10.1007/s10488-010-0319-7">doi:10.1007/s10488-010-0319-7</a></li>
+      <li>Seuren L, Williams R, Cresswell KM. <span class="venue">BMJ Digital Health and AI 2026;2(1):e000091.</span> <a href="https://doi.org/10.1136/bmjdh-2026-000091">doi:10.1136/bmjdh-2026-000091</a></li>
+    </ul>
+
+    <h3>Trials and evaluations of ambient scribes</h3>
+    <ul class="works">
+      <li>Lukac PJ, Turner W, Vangala S, et al. Ambient AI scribes in clinical practice: a randomized trial. <span class="venue">NEJM AI 2025;2(12).</span> <a href="https://doi.org/10.1056/aioa2501000">doi:10.1056/aioa2501000</a></li>
+      <li>Afshar M, et al. <span class="venue">NEJM AI 2025;2(12).</span></li>
+      <li>Booth SE, et al. <span class="venue">Ann Intern Med 2026.</span> <a href="https://doi.org/10.7326/ANNALS-25-05294">doi:10.7326/ANNALS-25-05294</a></li>
+      <li>Chowdhury A, et al. <span class="venue">J Am Med Inform Assoc 2026;33(5):990-999.</span> <a href="https://doi.org/10.1093/jamia/ocag018">doi:10.1093/jamia/ocag018</a></li>
+      <li>Worth JE, et al. <span class="venue">BMJ Digital Health and AI 2026;2(1):e000113.</span></li>
+      <li>Taylor SL, et al. <span class="venue">JMIR Med Inform 2026;14:e86474.</span> <a href="https://medinform.jmir.org/2026/1/e86474">medinform.jmir.org</a></li>
+    </ul>
+
+    <h3>Australian guidance and policy</h3>
+    <ul class="works">
+      <li>Australian Health Practitioner Regulation Agency. Meeting your professional obligations when using artificial intelligence in healthcare. <a href="https://www.ahpra.gov.au/Resources/Artificial-Intelligence-in-healthcare.aspx">ahpra.gov.au</a></li>
+      <li>Royal Australian College of General Practitioners. Artificial intelligence (AI) scribes fact sheet. <a href="https://www.racgp.org.au/running-a-practice/technology/business-technology/artificial-intelligence-ai-scribes-fact-sheet">racgp.org.au</a></li>
+      <li>Avant. AI scribes and patient consent. <a href="https://avant.org.au/resources/ai-scribes-and-patient-consent">avant.org.au</a></li>
+      <li>Australian Commission on Safety and Quality in Health Care. AI safety scenario: ambient scribe, version 1.0, August 2025. <a href="https://www.safetyandquality.gov.au/sites/default/files/2025-08/ai-safety-scenario-ambient-scribe.pdf">safetyandquality.gov.au</a></li>
+      <li>Department of Health, Disability and Ageing. Medicare Urgent Care Clinics Program Evaluation: Second Interim Report. February 2026. <a href="https://www.health.gov.au/sites/default/files/2026-02/medicare-urgent-care-clinics-program-evaluation-second-interim-report.pdf">health.gov.au</a></li>
+    </ul>
+
+    <h3>Commentary</h3>
+    <ul class="works">
+      <li>Adie J, Miller ER. The Practical Use of Scribes in Urgent and Primary Care. <span class="venue">Medscape, 19 October 2026.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Declarations</h2>
+    <p class="note">No financial relationship with any ambient AI scribe vendor: no payment, equity, royalties or in-kind support. Co-founder of Innovarius (medical devices, unrelated to this work) and of Living Centerline, a commercial AI-enabled wellbeing platform. No data from this work is shared with either. The slides were prepared with help from an AI model; the content, and every claim in it, is the author's.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions, collaboration and the write-up: contact details and profiles are on the <a href="/">main page</a>.</p>
+  </section>
+
+  <footer>
+    This page supports a conference presentation. It is not medical advice and does not offer or advertise clinical services.
+  </footer>
+
+</main>
+</body>
+</html>
